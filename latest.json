@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T12:01:31.560374+00:00",
+  "generated_at": "2026-12-21T15:03:24.567518+00:00",
   "summary": {
-    "healthy": 178,
+    "healthy": 177,
     "degraded": 1,
     "auth_gated": 12,
-    "down": 31,
+    "down": 32,
     "unknown": 0,
     "total": 222
   },
@@ -12,7 +12,7 @@
     {
       "provider": "alos_dem",
       "status": "healthy",
-      "response_time_ms": 3213,
+      "response_time_ms": 2038,
       "datasets_available": 1,
       "test_value": 434.02391975308643,
       "error": null
@@ -20,7 +20,7 @@
     {
       "provider": "alos_fnf",
       "status": "healthy",
-      "response_time_ms": 1621,
+      "response_time_ms": 3335,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -28,7 +28,7 @@
     {
       "provider": "arctic_dem",
       "status": "healthy",
-      "response_time_ms": 5439,
+      "response_time_ms": 4935,
       "datasets_available": 1,
       "test_value": 58.483524322509766,
       "error": null
@@ -36,7 +36,7 @@
     {
       "provider": "argentina_soil",
       "status": "healthy",
-      "response_time_ms": 7691,
+      "response_time_ms": 12380,
       "datasets_available": 1,
       "test_value": 0.0,
       "error": null
@@ -44,7 +44,7 @@
     {
       "provider": "aster_gdem",
       "status": "auth_gated",
-      "response_time_ms": 3,
+      "response_time_ms": 4,
       "datasets_available": 0,
       "test_value": null,
       "error": "auth-gated: [aster_gdem] Registration required. Register at: https://urs.earthdata.nasa.gov/users/tokens\nFree NASA Earthdata login required (ASTER GDEM tiles are in the lp-"
@@ -52,7 +52,7 @@
     {
       "provider": "australia_dea_lc",
       "status": "healthy",
-      "response_time_ms": 7628,
+      "response_time_ms": 8175,
       "datasets_available": 1,
       "test_value": 0.0029,
       "error": null
@@ -60,7 +60,7 @@
     {
       "provider": "australia_dem",
       "status": "healthy",
-      "response_time_ms": 14584,
+      "response_time_ms": 8197,
       "datasets_available": 1,
       "test_value": 218.78826904296875,
       "error": null
@@ -68,15 +68,15 @@
     {
       "provider": "australia_frac_cover",
       "status": "healthy",
-      "response_time_ms": 5562,
+      "response_time_ms": 8128,
       "datasets_available": 1,
-      "test_value": 52.5283381364073,
+      "test_value": 21.3314121037464,
       "error": null
     },
     {
       "provider": "australia_water_obs",
       "status": "healthy",
-      "response_time_ms": 3834,
+      "response_time_ms": 4193,
       "datasets_available": 1,
       "test_value": 0.5138192772865295,
       "error": null
@@ -84,7 +84,7 @@
     {
       "provider": "austria_tirol_dem",
       "status": "healthy",
-      "response_time_ms": 7516,
+      "response_time_ms": 5869,
       "datasets_available": 1,
       "test_value": 37.302311435523116,
       "error": null
@@ -92,7 +92,7 @@
     {
       "provider": "belgium_aquifer",
       "status": "healthy",
-      "response_time_ms": 7594,
+      "response_time_ms": 17182,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -100,7 +100,7 @@
     {
       "provider": "belgium_flanders_dem",
       "status": "healthy",
-      "response_time_ms": 5363,
+      "response_time_ms": 6057,
       "datasets_available": 1,
       "test_value": 190.84940373560343,
       "error": null
@@ -108,7 +108,7 @@
     {
       "provider": "belgium_groundwater",
       "status": "healthy",
-      "response_time_ms": 7554,
+      "response_time_ms": 2444,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -116,7 +116,7 @@
     {
       "provider": "belgium_hydrostrat",
       "status": "healthy",
-      "response_time_ms": 6986,
+      "response_time_ms": 10195,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -124,7 +124,7 @@
     {
       "provider": "belgium_lithology",
       "status": "healthy",
-      "response_time_ms": 7570,
+      "response_time_ms": 6205,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -132,15 +132,15 @@
     {
       "provider": "belgium_soil",
       "status": "healthy",
-      "response_time_ms": 2041,
+      "response_time_ms": 2412,
       "datasets_available": 1,
-      "test_value": 0.0053,
+      "test_value": 0.0054,
       "error": null
     },
     {
       "provider": "belgium_wallonia_dem",
       "status": "healthy",
-      "response_time_ms": 2143,
+      "response_time_ms": 2639,
       "datasets_available": 1,
       "test_value": 32.021036,
       "error": null
@@ -148,7 +148,7 @@
     {
       "provider": "biodiversity",
       "status": "healthy",
-      "response_time_ms": 1937,
+      "response_time_ms": 1938,
       "datasets_available": 1,
       "test_value": 0.8716685175895691,
       "error": null
@@ -156,7 +156,7 @@
     {
       "provider": "brazil_biomes",
       "status": "healthy",
-      "response_time_ms": 4551,
+      "response_time_ms": 4294,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -164,7 +164,7 @@
     {
       "provider": "brazil_soil",
       "status": "healthy",
-      "response_time_ms": 7027,
+      "response_time_ms": 9890,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -172,7 +172,7 @@
     {
       "provider": "canada_aafc_crops",
       "status": "healthy",
-      "response_time_ms": 6968,
+      "response_time_ms": 4117,
       "datasets_available": 1,
       "test_value": 0.0073,
       "error": null
@@ -180,7 +180,7 @@
     {
       "provider": "canada_fgp_lc",
       "status": "healthy",
-      "response_time_ms": 1957,
+      "response_time_ms": 222,
       "datasets_available": 1,
       "test_value": 0.009,
       "error": null
@@ -188,7 +188,7 @@
     {
       "provider": "canada_geology",
       "status": "healthy",
-      "response_time_ms": 6944,
+      "response_time_ms": 8769,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -196,7 +196,7 @@
     {
       "provider": "canada_hrdem",
       "status": "healthy",
-      "response_time_ms": 2841,
+      "response_time_ms": 1722,
       "datasets_available": 1,
       "test_value": 1034.58251953125,
       "error": null
@@ -204,7 +204,7 @@
     {
       "provider": "canopy_height",
       "status": "down",
-      "response_time_ms": 1720,
+      "response_time_ms": 2000,
       "datasets_available": 0,
       "test_value": null,
       "error": "[canopy_height] Tile window read failed for N39W099: '/vsicurl/https://libdrive.ethz.ch/index.php/s/cO8or7iOe5dT2Rt/download?path=%2F3deg_cogs&files=ETH_GlobalCanopyHeight_10m_2020_N39W099_Map.tif' no"
@@ -212,7 +212,7 @@
     {
       "provider": "chloris_biomass",
       "status": "healthy",
-      "response_time_ms": 2681,
+      "response_time_ms": 2590,
       "datasets_available": 2,
       "test_value": 9839.285714285714,
       "error": null
@@ -220,7 +220,7 @@
     {
       "provider": "colombia_lc",
       "status": "healthy",
-      "response_time_ms": 7036,
+      "response_time_ms": 4884,
       "datasets_available": 1,
       "test_value": 0.2051,
       "error": null
@@ -228,7 +228,7 @@
     {
       "provider": "cop_dem_90",
       "status": "healthy",
-      "response_time_ms": 4578,
+      "response_time_ms": 4842,
       "datasets_available": 1,
       "test_value": 432.40216064453125,
       "error": null
@@ -236,7 +236,7 @@
     {
       "provider": "copernicus_dem",
       "status": "healthy",
-      "response_time_ms": 2500,
+      "response_time_ms": 3087,
       "datasets_available": 1,
       "test_value": 432.2395935058594,
       "error": null
@@ -244,7 +244,7 @@
     {
       "provider": "corine_lc",
       "status": "auth_gated",
-      "response_time_ms": 3,
+      "response_time_ms": 4,
       "datasets_available": 0,
       "test_value": null,
       "error": "auth-gated: [corine_lc] Registration required. Register at: https://dataspace.copernicus.eu/\nFree Copernicus Data Space registration required.\n1. Register at: https://datas"
@@ -252,7 +252,7 @@
     {
       "provider": "croatia_dem",
       "status": "healthy",
-      "response_time_ms": 4046,
+      "response_time_ms": 6686,
       "datasets_available": 1,
       "test_value": 255.0,
       "error": null
@@ -260,7 +260,7 @@
     {
       "provider": "croatia_lc",
       "status": "healthy",
-      "response_time_ms": 3656,
+      "response_time_ms": 3996,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -268,7 +268,7 @@
     {
       "provider": "czech_dem",
       "status": "healthy",
-      "response_time_ms": 1647,
+      "response_time_ms": 2176,
       "datasets_available": 1,
       "test_value": 288.36822509765625,
       "error": null
@@ -276,7 +276,7 @@
     {
       "provider": "czech_dem_rest",
       "status": "healthy",
-      "response_time_ms": 1313,
+      "response_time_ms": 2235,
       "datasets_available": 1,
       "test_value": 288.36822509765625,
       "error": null
@@ -284,7 +284,7 @@
     {
       "provider": "dea_africa_cropland",
       "status": "healthy",
-      "response_time_ms": 42583,
+      "response_time_ms": 5875,
       "datasets_available": 1,
       "test_value": 0.5422,
       "error": null
@@ -292,7 +292,7 @@
     {
       "provider": "dea_africa_dem",
       "status": "healthy",
-      "response_time_ms": 44235,
+      "response_time_ms": 6342,
       "datasets_available": 1,
       "test_value": 12.216482162475586,
       "error": null
@@ -300,7 +300,7 @@
     {
       "provider": "dea_africa_fc",
       "status": "healthy",
-      "response_time_ms": 6884,
+      "response_time_ms": 48668,
       "datasets_available": 1,
       "test_value": 40.009454545454545,
       "error": null
@@ -308,7 +308,7 @@
     {
       "provider": "dea_africa_lc",
       "status": "healthy",
-      "response_time_ms": 5437,
+      "response_time_ms": 48642,
       "datasets_available": 1,
       "test_value": 0.2826,
       "error": null
@@ -316,7 +316,7 @@
     {
       "provider": "dea_africa_mangroves",
       "status": "healthy",
-      "response_time_ms": 57239,
+      "response_time_ms": 58840,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -324,7 +324,7 @@
     {
       "provider": "dea_africa_ndvi",
       "status": "healthy",
-      "response_time_ms": 10468,
+      "response_time_ms": 15829,
       "datasets_available": 1,
       "test_value": 0.6821978688240051,
       "error": null
@@ -332,7 +332,7 @@
     {
       "provider": "dea_africa_water",
       "status": "healthy",
-      "response_time_ms": 5635,
+      "response_time_ms": 4601,
       "datasets_available": 1,
       "test_value": 0.9154182076454163,
       "error": null
@@ -364,7 +364,7 @@
     {
       "provider": "eea_forest_type",
       "status": "healthy",
-      "response_time_ms": 1952,
+      "response_time_ms": 1400,
       "datasets_available": 1,
       "test_value": 0.3514,
       "error": null
@@ -372,7 +372,7 @@
     {
       "provider": "eea_grassland",
       "status": "healthy",
-      "response_time_ms": 1948,
+      "response_time_ms": 1588,
       "datasets_available": 1,
       "test_value": 0.7374,
       "error": null
@@ -380,7 +380,7 @@
     {
       "provider": "eea_imperv_density",
       "status": "healthy",
-      "response_time_ms": 1254,
+      "response_time_ms": 712,
       "datasets_available": 1,
       "test_value": 0.0,
       "error": null
@@ -388,7 +388,7 @@
     {
       "provider": "eea_imperviousness",
       "status": "healthy",
-      "response_time_ms": 1488,
+      "response_time_ms": 1577,
       "datasets_available": 1,
       "test_value": 0.0,
       "error": null
@@ -396,7 +396,7 @@
     {
       "provider": "eea_leaf_type",
       "status": "healthy",
-      "response_time_ms": 733,
+      "response_time_ms": 942,
       "datasets_available": 1,
       "test_value": 0.3558,
       "error": null
@@ -404,7 +404,7 @@
     {
       "provider": "eea_leaf_type_change",
       "status": "healthy",
-      "response_time_ms": 3200,
+      "response_time_ms": 1694,
       "datasets_available": 1,
       "test_value": 0.3486,
       "error": null
@@ -412,7 +412,7 @@
     {
       "provider": "eea_small_woody",
       "status": "healthy",
-      "response_time_ms": 974,
+      "response_time_ms": 1556,
       "datasets_available": 1,
       "test_value": 9.329816,
       "error": null
@@ -420,7 +420,7 @@
     {
       "provider": "eea_tree_cover",
       "status": "healthy",
-      "response_time_ms": 3002,
+      "response_time_ms": 1150,
       "datasets_available": 1,
       "test_value": 42.80102,
       "error": null
@@ -428,7 +428,7 @@
     {
       "provider": "eea_tree_cover_change",
       "status": "healthy",
-      "response_time_ms": 2664,
+      "response_time_ms": 1954,
       "datasets_available": 1,
       "test_value": 0.3486,
       "error": null
@@ -436,7 +436,7 @@
     {
       "provider": "eea_water_wetness",
       "status": "healthy",
-      "response_time_ms": 1135,
+      "response_time_ms": 854,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -444,7 +444,7 @@
     {
       "provider": "esa_cci_lc",
       "status": "healthy",
-      "response_time_ms": 1512,
+      "response_time_ms": 1966,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -452,7 +452,7 @@
     {
       "provider": "esa_worldcover",
       "status": "healthy",
-      "response_time_ms": 1463,
+      "response_time_ms": 3050,
       "datasets_available": 1,
       "test_value": 0.0236,
       "error": null
@@ -460,7 +460,7 @@
     {
       "provider": "esri_lulc",
       "status": "healthy",
-      "response_time_ms": 1967,
+      "response_time_ms": 2084,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -468,7 +468,7 @@
     {
       "provider": "estonia_geology",
       "status": "healthy",
-      "response_time_ms": 3673,
+      "response_time_ms": 3834,
       "datasets_available": 1,
       "test_value": 0.0004,
       "error": null
@@ -476,7 +476,7 @@
     {
       "provider": "estonia_lc",
       "status": "healthy",
-      "response_time_ms": 2272,
+      "response_time_ms": 2871,
       "datasets_available": 1,
       "test_value": 0.0,
       "error": null
@@ -484,7 +484,7 @@
     {
       "provider": "ethiopia_lc",
       "status": "healthy",
-      "response_time_ms": 56804,
+      "response_time_ms": 55970,
       "datasets_available": 1,
       "test_value": 0.194,
       "error": null
@@ -492,7 +492,7 @@
     {
       "provider": "etopo_2022",
       "status": "healthy",
-      "response_time_ms": 1195,
+      "response_time_ms": 843,
       "datasets_available": 1,
       "test_value": 162.9076,
       "error": null
@@ -500,7 +500,7 @@
     {
       "provider": "finland_catchments",
       "status": "healthy",
-      "response_time_ms": 2202,
+      "response_time_ms": 2150,
       "datasets_available": 1,
       "test_value": 0.0001,
       "error": null
@@ -508,7 +508,7 @@
     {
       "provider": "finland_dem",
       "status": "auth_gated",
-      "response_time_ms": 3,
+      "response_time_ms": 4,
       "datasets_available": 0,
       "test_value": null,
       "error": "auth-gated: [finland_dem] Registration required. Register at: https://www.maanmittauslaitos.fi/rajapinnat/api-avaimen-ohje\nRegister for a free API key, then:\n  export CAS_M"
@@ -516,7 +516,7 @@
     {
       "provider": "finland_forest_height",
       "status": "healthy",
-      "response_time_ms": 1641,
+      "response_time_ms": 1555,
       "datasets_available": 1,
       "test_value": 8.342512,
       "error": null
@@ -524,7 +524,7 @@
     {
       "provider": "finland_lc",
       "status": "healthy",
-      "response_time_ms": 3276,
+      "response_time_ms": 2949,
       "datasets_available": 1,
       "test_value": 0.0672,
       "error": null
@@ -532,7 +532,7 @@
     {
       "provider": "finland_site_type",
       "status": "healthy",
-      "response_time_ms": 981,
+      "response_time_ms": 1128,
       "datasets_available": 1,
       "test_value": 0.0216,
       "error": null
@@ -540,7 +540,7 @@
     {
       "provider": "finland_soil",
       "status": "healthy",
-      "response_time_ms": 487,
+      "response_time_ms": 707,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -548,7 +548,7 @@
     {
       "provider": "france_dem",
       "status": "healthy",
-      "response_time_ms": 148835,
+      "response_time_ms": 129615,
       "datasets_available": 1,
       "test_value": -99999.0,
       "error": null
@@ -556,7 +556,7 @@
     {
       "provider": "france_lc",
       "status": "healthy",
-      "response_time_ms": 1370,
+      "response_time_ms": 1459,
       "datasets_available": 1,
       "test_value": 0.0318,
       "error": null
@@ -564,15 +564,15 @@
     {
       "provider": "france_lithology",
       "status": "down",
-      "response_time_ms": 1199,
+      "response_time_ms": 1219,
       "datasets_available": 0,
       "test_value": null,
-      "error": "'/vsimem/50b3eee1-dd76-479f-8c59-84665f6ca214/50b3eee1-dd76-479f-8c59-84665f6ca214.tif' not recognized as being in a supported file format."
+      "error": "'/vsimem/e25e93ca-10ee-4250-9b59-b4f2e822b0dd/e25e93ca-10ee-4250-9b59-b4f2e822b0dd.tif' not recognized as being in a supported file format."
     },
     {
       "provider": "france_soil",
       "status": "healthy",
-      "response_time_ms": 1659,
+      "response_time_ms": 1551,
       "datasets_available": 1,
       "test_value": 255.0,
       "error": null
@@ -580,7 +580,7 @@
     {
       "provider": "gebco",
       "status": "healthy",
-      "response_time_ms": 1242,
+      "response_time_ms": 1403,
       "datasets_available": 1,
       "test_value": 255.0,
       "error": null
@@ -588,7 +588,7 @@
     {
       "provider": "germany_air_capacity",
       "status": "healthy",
-      "response_time_ms": 7093,
+      "response_time_ms": 7438,
       "datasets_available": 1,
       "test_value": 1.981177899210686,
       "error": null
@@ -596,7 +596,7 @@
     {
       "provider": "germany_bb_dem",
       "status": "healthy",
-      "response_time_ms": 1886,
+      "response_time_ms": 2343,
       "datasets_available": 1,
       "test_value": 43.781219482421875,
       "error": null
@@ -604,7 +604,7 @@
     {
       "provider": "germany_cropland_oc",
       "status": "healthy",
-      "response_time_ms": 939,
+      "response_time_ms": 880,
       "datasets_available": 1,
       "test_value": 0.7997,
       "error": null
@@ -620,7 +620,7 @@
     {
       "provider": "germany_erosion_water",
       "status": "healthy",
-      "response_time_ms": 828,
+      "response_time_ms": 1085,
       "datasets_available": 1,
       "test_value": 0.0715,
       "error": null
@@ -628,7 +628,7 @@
     {
       "provider": "germany_field_capacity",
       "status": "healthy",
-      "response_time_ms": 992,
+      "response_time_ms": 894,
       "datasets_available": 1,
       "test_value": 2.346946946946947,
       "error": null
@@ -636,7 +636,7 @@
     {
       "provider": "germany_gw_recharge",
       "status": "healthy",
-      "response_time_ms": 980,
+      "response_time_ms": 841,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -644,7 +644,7 @@
     {
       "provider": "germany_hamburg_dem",
       "status": "healthy",
-      "response_time_ms": 1647,
+      "response_time_ms": 1999,
       "datasets_available": 1,
       "test_value": 216.86612,
       "error": null
@@ -652,7 +652,7 @@
     {
       "provider": "germany_hessen_dem",
       "status": "healthy",
-      "response_time_ms": 1390,
+      "response_time_ms": 2168,
       "datasets_available": 1,
       "test_value": 123.41273368436308,
       "error": null
@@ -660,7 +660,7 @@
     {
       "provider": "germany_humus",
       "status": "healthy",
-      "response_time_ms": 888,
+      "response_time_ms": 932,
       "datasets_available": 1,
       "test_value": 0.5993,
       "error": null
@@ -668,7 +668,7 @@
     {
       "provider": "germany_lc",
       "status": "healthy",
-      "response_time_ms": 18935,
+      "response_time_ms": 9370,
       "datasets_available": 1,
       "test_value": 0.1593,
       "error": null
@@ -676,7 +676,7 @@
     {
       "provider": "germany_mv_dem",
       "status": "healthy",
-      "response_time_ms": 1761,
+      "response_time_ms": 1989,
       "datasets_available": 1,
       "test_value": 48.093101501464844,
       "error": null
@@ -684,7 +684,7 @@
     {
       "provider": "germany_nrw_dgm1",
       "status": "healthy",
-      "response_time_ms": 1851,
+      "response_time_ms": 1495,
       "datasets_available": 1,
       "test_value": 159.59747314453125,
       "error": null
@@ -692,7 +692,7 @@
     {
       "provider": "germany_soil",
       "status": "healthy",
-      "response_time_ms": 580,
+      "response_time_ms": 817,
       "datasets_available": 1,
       "test_value": 0.0101,
       "error": null
@@ -700,7 +700,7 @@
     {
       "provider": "germany_soil_quality",
       "status": "healthy",
-      "response_time_ms": 848,
+      "response_time_ms": 964,
       "datasets_available": 1,
       "test_value": 1.0158102766798418,
       "error": null
@@ -708,7 +708,7 @@
     {
       "provider": "germany_soil_retention",
       "status": "healthy",
-      "response_time_ms": 831,
+      "response_time_ms": 713,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -716,7 +716,7 @@
     {
       "provider": "germany_soil_texture",
       "status": "healthy",
-      "response_time_ms": 913,
+      "response_time_ms": 999,
       "datasets_available": 1,
       "test_value": 0.0186,
       "error": null
@@ -724,7 +724,7 @@
     {
       "provider": "germany_soil_water",
       "status": "healthy",
-      "response_time_ms": 750,
+      "response_time_ms": 902,
       "datasets_available": 1,
       "test_value": 2.346946946946947,
       "error": null
@@ -732,7 +732,7 @@
     {
       "provider": "germany_thuringia_dem",
       "status": "healthy",
-      "response_time_ms": 6766,
+      "response_time_ms": 9473,
       "datasets_available": 1,
       "test_value": 255.0,
       "error": null
@@ -740,7 +740,7 @@
     {
       "provider": "germany_wind_erosion",
       "status": "healthy",
-      "response_time_ms": 669,
+      "response_time_ms": 893,
       "datasets_available": 1,
       "test_value": 0.1518,
       "error": null
@@ -748,7 +748,7 @@
     {
       "provider": "ghsl",
       "status": "healthy",
-      "response_time_ms": 5593,
+      "response_time_ms": 6220,
       "datasets_available": 2,
       "test_value": 2284.2083333333335,
       "error": null
@@ -756,7 +756,7 @@
     {
       "provider": "glhymps",
       "status": "degraded",
-      "response_time_ms": 1,
+      "response_time_ms": 3,
       "datasets_available": 3,
       "test_value": null,
       "error": "mirror not synced"
@@ -764,7 +764,7 @@
     {
       "provider": "gnatsgo",
       "status": "healthy",
-      "response_time_ms": 2136,
+      "response_time_ms": 6025,
       "datasets_available": 9,
       "test_value": 9.268871307373047,
       "error": null
@@ -772,7 +772,7 @@
     {
       "provider": "greece_geology",
       "status": "down",
-      "response_time_ms": 60009,
+      "response_time_ms": 61295,
       "datasets_available": 0,
       "test_value": null,
       "error": "[greece_geology] WCS request failed: "
@@ -780,7 +780,7 @@
     {
       "provider": "hansen_forest",
       "status": "healthy",
-      "response_time_ms": 827,
+      "response_time_ms": 1276,
       "datasets_available": 3,
       "test_value": 2.98,
       "error": null
@@ -788,7 +788,7 @@
     {
       "provider": "hgb_biomass",
       "status": "healthy",
-      "response_time_ms": 2059,
+      "response_time_ms": 2807,
       "datasets_available": 2,
       "test_value": 33.97222222222222,
       "error": null
@@ -796,7 +796,7 @@
     {
       "provider": "hrea",
       "status": "healthy",
-      "response_time_ms": 2002,
+      "response_time_ms": 4405,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -804,7 +804,7 @@
     {
       "provider": "hydrobasins",
       "status": "healthy",
-      "response_time_ms": 228,
+      "response_time_ms": 2087,
       "datasets_available": 1,
       "test_value": 1781338.5195,
       "error": null
@@ -812,7 +812,7 @@
     {
       "provider": "hydrolakes",
       "status": "healthy",
-      "response_time_ms": 890,
+      "response_time_ms": 2666,
       "datasets_available": 1,
       "test_value": 200.5,
       "error": null
@@ -820,7 +820,7 @@
     {
       "provider": "hydrorivers",
       "status": "healthy",
-      "response_time_ms": 368,
+      "response_time_ms": 2323,
       "datasets_available": 1,
       "test_value": 29613.148,
       "error": null
@@ -828,7 +828,7 @@
     {
       "provider": "india_lulc",
       "status": "healthy",
-      "response_time_ms": 42731,
+      "response_time_ms": 48249,
       "datasets_available": 1,
       "test_value": 0.0002,
       "error": null
@@ -836,7 +836,7 @@
     {
       "provider": "india_soil",
       "status": "healthy",
-      "response_time_ms": 3780,
+      "response_time_ms": 4733,
       "datasets_available": 1,
       "test_value": 0.0014,
       "error": null
@@ -844,7 +844,7 @@
     {
       "provider": "io_lulc",
       "status": "healthy",
-      "response_time_ms": 1633,
+      "response_time_ms": 1630,
       "datasets_available": 1,
       "test_value": 0.0007,
       "error": null
@@ -852,7 +852,7 @@
     {
       "provider": "io_lulc_9class",
       "status": "healthy",
-      "response_time_ms": 929,
+      "response_time_ms": 1033,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -860,7 +860,7 @@
     {
       "provider": "ireland_aquifer",
       "status": "down",
-      "response_time_ms": 325,
+      "response_time_ms": 2532,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_aquifer] WCS returned 403"
@@ -868,7 +868,7 @@
     {
       "provider": "ireland_bedrock",
       "status": "down",
-      "response_time_ms": 318,
+      "response_time_ms": 570,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_bedrock] WCS returned 403"
@@ -876,7 +876,7 @@
     {
       "provider": "ireland_catchments",
       "status": "down",
-      "response_time_ms": 66,
+      "response_time_ms": 275,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_catchments] WCS returned 403"
@@ -884,7 +884,7 @@
     {
       "provider": "ireland_corine",
       "status": "down",
-      "response_time_ms": 584,
+      "response_time_ms": 285,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_corine] WCS returned 403"
@@ -892,7 +892,7 @@
     {
       "provider": "ireland_flood",
       "status": "down",
-      "response_time_ms": 585,
+      "response_time_ms": 199,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_flood] WCS returned 403"
@@ -900,7 +900,7 @@
     {
       "provider": "ireland_gravel_aquifer",
       "status": "down",
-      "response_time_ms": 114,
+      "response_time_ms": 138,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_gravel_aquifer] WCS returned 403"
@@ -908,7 +908,7 @@
     {
       "provider": "ireland_groundwater",
       "status": "down",
-      "response_time_ms": 74,
+      "response_time_ms": 161,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_groundwater] WCS returned 403"
@@ -916,7 +916,7 @@
     {
       "provider": "ireland_gw_vulnerability",
       "status": "down",
-      "response_time_ms": 154,
+      "response_time_ms": 161,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_gw_vulnerability] WCS returned 403"
@@ -924,7 +924,7 @@
     {
       "provider": "ireland_lakes",
       "status": "down",
-      "response_time_ms": 74,
+      "response_time_ms": 274,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_lakes] WCS returned 403"
@@ -932,7 +932,7 @@
     {
       "provider": "ireland_peatland",
       "status": "down",
-      "response_time_ms": 85,
+      "response_time_ms": 167,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_peatland] WCS returned 403"
@@ -940,7 +940,7 @@
     {
       "provider": "ireland_soil",
       "status": "down",
-      "response_time_ms": 73,
+      "response_time_ms": 273,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_soil] WCS returned 403"
@@ -948,7 +948,7 @@
     {
       "provider": "ireland_soil_wetdry",
       "status": "down",
-      "response_time_ms": 85,
+      "response_time_ms": 165,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_soil_wetdry] WCS returned 403"
@@ -956,7 +956,7 @@
     {
       "provider": "ireland_subsoil",
       "status": "down",
-      "response_time_ms": 77,
+      "response_time_ms": 106,
       "datasets_available": 0,
       "test_value": null,
       "error": "[ireland_subsoil] WCS returned 403"
@@ -964,7 +964,7 @@
     {
       "provider": "isric_soilgrids",
       "status": "healthy",
-      "response_time_ms": 6122,
+      "response_time_ms": 33773,
       "datasets_available": 78,
       "test_value": 369.44444444444446,
       "error": null
@@ -972,7 +972,7 @@
     {
       "provider": "japan_gsi",
       "status": "healthy",
-      "response_time_ms": 3973,
+      "response_time_ms": 1318,
       "datasets_available": 1,
       "test_value": 938.6206429730356,
       "error": null
@@ -980,7 +980,7 @@
     {
       "provider": "jrc_gsw",
       "status": "healthy",
-      "response_time_ms": 3857,
+      "response_time_ms": 3446,
       "datasets_available": 5,
       "test_value": 98.4625,
       "error": null
@@ -988,7 +988,7 @@
     {
       "provider": "lithuania_dem",
       "status": "healthy",
-      "response_time_ms": 2300,
+      "response_time_ms": 3806,
       "datasets_available": 1,
       "test_value": 255.0,
       "error": null
@@ -996,23 +996,23 @@
     {
       "provider": "lithuania_soil",
       "status": "healthy",
-      "response_time_ms": 2320,
+      "response_time_ms": 1297,
       "datasets_available": 1,
       "test_value": 0.0016,
       "error": null
     },
     {
       "provider": "luxembourg_dem",
-      "status": "healthy",
-      "response_time_ms": 4886,
-      "datasets_available": 1,
-      "test_value": 30.519028346589607,
-      "error": null
+      "status": "down",
+      "response_time_ms": 60012,
+      "datasets_available": 0,
+      "test_value": null,
+      "error": "[luxembourg_dem] WCS request failed: "
     },
     {
       "provider": "mapbiomas_amazonia",
       "status": "down",
-      "response_time_ms": 127,
+      "response_time_ms": 328,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_amazonia] COG read failed: HTTP response code: 403"
@@ -1020,7 +1020,7 @@
     {
       "provider": "mapbiomas_bolivia",
       "status": "down",
-      "response_time_ms": 131,
+      "response_time_ms": 308,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_bolivia] COG read failed: HTTP response code: 403"
@@ -1028,7 +1028,7 @@
     {
       "provider": "mapbiomas_brazil",
       "status": "down",
-      "response_time_ms": 106,
+      "response_time_ms": 289,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_brazil] COG read failed: HTTP response code: 403"
@@ -1036,7 +1036,7 @@
     {
       "provider": "mapbiomas_chaco",
       "status": "down",
-      "response_time_ms": 106,
+      "response_time_ms": 252,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_chaco] COG read failed: HTTP response code: 403"
@@ -1044,7 +1044,7 @@
     {
       "provider": "mapbiomas_colombia",
       "status": "down",
-      "response_time_ms": 104,
+      "response_time_ms": 373,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_colombia] COG read failed: HTTP response code: 403"
@@ -1052,7 +1052,7 @@
     {
       "provider": "mapbiomas_indonesia",
       "status": "down",
-      "response_time_ms": 109,
+      "response_time_ms": 159,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_indonesia] COG read failed: HTTP response code: 403"
@@ -1060,7 +1060,7 @@
     {
       "provider": "mapbiomas_pampa",
       "status": "down",
-      "response_time_ms": 97,
+      "response_time_ms": 204,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_pampa] COG read failed: HTTP response code: 403"
@@ -1068,7 +1068,7 @@
     {
       "provider": "mapbiomas_paraguay",
       "status": "down",
-      "response_time_ms": 100,
+      "response_time_ms": 248,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_paraguay] COG read failed: HTTP response code: 403"
@@ -1076,7 +1076,7 @@
     {
       "provider": "mapbiomas_peru",
       "status": "down",
-      "response_time_ms": 102,
+      "response_time_ms": 244,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_peru] COG read failed: HTTP response code: 403"
@@ -1084,7 +1084,7 @@
     {
       "provider": "mapbiomas_uruguay",
       "status": "down",
-      "response_time_ms": 116,
+      "response_time_ms": 267,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_uruguay] COG read failed: HTTP response code: 403"
@@ -1092,7 +1092,7 @@
     {
       "provider": "mapbiomas_venezuela",
       "status": "down",
-      "response_time_ms": 114,
+      "response_time_ms": 203,
       "datasets_available": 0,
       "test_value": null,
       "error": "[mapbiomas_venezuela] COG read failed: HTTP response code: 403"
@@ -1116,7 +1116,7 @@
     {
       "provider": "mexico_lc",
       "status": "healthy",
-      "response_time_ms": 3752,
+      "response_time_ms": 1440,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1124,7 +1124,7 @@
     {
       "provider": "mexico_soil",
       "status": "healthy",
-      "response_time_ms": 19349,
+      "response_time_ms": 19197,
       "datasets_available": 1,
       "test_value": 0.0007,
       "error": null
@@ -1132,7 +1132,7 @@
     {
       "provider": "mobi",
       "status": "healthy",
-      "response_time_ms": 1527,
+      "response_time_ms": 1624,
       "datasets_available": 2,
       "test_value": 3.186924004694447e-05,
       "error": null
@@ -1140,7 +1140,7 @@
     {
       "provider": "modis_lc",
       "status": "auth_gated",
-      "response_time_ms": 3,
+      "response_time_ms": 4,
       "datasets_available": 0,
       "test_value": null,
       "error": "auth-gated: [modis_lc] Registration required. Register at: https://urs.earthdata.nasa.gov/users/new\nFree NASA Earthdata login required.\n1. Register at: https://urs.earthdat"
@@ -1148,7 +1148,7 @@
     {
       "provider": "modis_snow",
       "status": "healthy",
-      "response_time_ms": 2591,
+      "response_time_ms": 2408,
       "datasets_available": 1,
       "test_value": 25.0,
       "error": null
@@ -1156,7 +1156,7 @@
     {
       "provider": "ms_buildings",
       "status": "healthy",
-      "response_time_ms": 1409,
+      "response_time_ms": 450,
       "datasets_available": 1,
       "test_value": 129554779.0,
       "error": null
@@ -1164,7 +1164,7 @@
     {
       "provider": "mtbs",
       "status": "healthy",
-      "response_time_ms": 3308,
+      "response_time_ms": 2433,
       "datasets_available": 1,
       "test_value": 0.0944,
       "error": null
@@ -1172,7 +1172,7 @@
     {
       "provider": "nasadem",
       "status": "healthy",
-      "response_time_ms": 1600,
+      "response_time_ms": 3721,
       "datasets_available": 1,
       "test_value": 432.0787037037037,
       "error": null
@@ -1180,7 +1180,7 @@
     {
       "provider": "netherlands_ahn",
       "status": "healthy",
-      "response_time_ms": 4239,
+      "response_time_ms": 4687,
       "datasets_available": 1,
       "test_value": 15.758295059204102,
       "error": null
@@ -1188,7 +1188,7 @@
     {
       "provider": "netherlands_crops",
       "status": "healthy",
-      "response_time_ms": 3282,
+      "response_time_ms": 4082,
       "datasets_available": 1,
       "test_value": 0.0411,
       "error": null
@@ -1196,7 +1196,7 @@
     {
       "provider": "netherlands_dsm",
       "status": "healthy",
-      "response_time_ms": 1622,
+      "response_time_ms": 1877,
       "datasets_available": 1,
       "test_value": 21.084693908691406,
       "error": null
@@ -1204,7 +1204,7 @@
     {
       "provider": "netherlands_natura2000",
       "status": "healthy",
-      "response_time_ms": 481,
+      "response_time_ms": 581,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1212,7 +1212,7 @@
     {
       "provider": "netherlands_soil",
       "status": "healthy",
-      "response_time_ms": 500,
+      "response_time_ms": 575,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1220,7 +1220,7 @@
     {
       "provider": "nigeria_lc",
       "status": "healthy",
-      "response_time_ms": 44868,
+      "response_time_ms": 45861,
       "datasets_available": 1,
       "test_value": 0.3672,
       "error": null
@@ -1228,7 +1228,7 @@
     {
       "provider": "nlcd",
       "status": "healthy",
-      "response_time_ms": 2325,
+      "response_time_ms": 406,
       "datasets_available": 1,
       "test_value": 0.0061,
       "error": null
@@ -1236,7 +1236,7 @@
     {
       "provider": "nlcd_change_index",
       "status": "healthy",
-      "response_time_ms": 2149,
+      "response_time_ms": 340,
       "datasets_available": 1,
       "test_value": 0.9702,
       "error": null
@@ -1252,7 +1252,7 @@
     {
       "provider": "noaa_ccap",
       "status": "healthy",
-      "response_time_ms": 1549,
+      "response_time_ms": 2027,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1260,7 +1260,7 @@
     {
       "provider": "norway_ar5",
       "status": "healthy",
-      "response_time_ms": 1827,
+      "response_time_ms": 3561,
       "datasets_available": 1,
       "test_value": 0.0014,
       "error": null
@@ -1268,7 +1268,7 @@
     {
       "provider": "norway_dem",
       "status": "healthy",
-      "response_time_ms": 970,
+      "response_time_ms": 2207,
       "datasets_available": 1,
       "test_value": 161.24377627417223,
       "error": null
@@ -1276,7 +1276,7 @@
     {
       "provider": "norway_forest",
       "status": "healthy",
-      "response_time_ms": 1398,
+      "response_time_ms": 1518,
       "datasets_available": 1,
       "test_value": 251.850868,
       "error": null
@@ -1284,7 +1284,7 @@
     {
       "provider": "norway_geology",
       "status": "healthy",
-      "response_time_ms": 1751,
+      "response_time_ms": 1927,
       "datasets_available": 1,
       "test_value": 0.0,
       "error": null
@@ -1292,7 +1292,7 @@
     {
       "provider": "norway_landslide",
       "status": "down",
-      "response_time_ms": 996,
+      "response_time_ms": 1504,
       "datasets_available": 0,
       "test_value": null,
       "error": "[norway_landslide] WCS returned 404"
@@ -1300,7 +1300,7 @@
     {
       "provider": "norway_tree_species",
       "status": "healthy",
-      "response_time_ms": 2504,
+      "response_time_ms": 3000,
       "datasets_available": 1,
       "test_value": 0.0113,
       "error": null
@@ -1308,7 +1308,7 @@
     {
       "provider": "norway_tree_volume",
       "status": "healthy",
-      "response_time_ms": 2569,
+      "response_time_ms": 2616,
       "datasets_available": 1,
       "test_value": 253.475368,
       "error": null
@@ -1316,7 +1316,7 @@
     {
       "provider": "norway_vegetation",
       "status": "healthy",
-      "response_time_ms": 1718,
+      "response_time_ms": 3372,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1324,7 +1324,7 @@
     {
       "provider": "nrcan_lc",
       "status": "healthy",
-      "response_time_ms": 1482,
+      "response_time_ms": 1870,
       "datasets_available": 1,
       "test_value": 0.0011,
       "error": null
@@ -1332,7 +1332,7 @@
     {
       "provider": "openlandmap",
       "status": "healthy",
-      "response_time_ms": 1227,
+      "response_time_ms": 1298,
       "datasets_available": 7,
       "test_value": 13.63888888888889,
       "error": null
@@ -1340,7 +1340,7 @@
     {
       "provider": "opentopography",
       "status": "auth_gated",
-      "response_time_ms": 3,
+      "response_time_ms": 4,
       "datasets_available": 0,
       "test_value": null,
       "error": "auth-gated: [opentopography] Registration required. Register at: https://portal.opentopography.org/\nFree API key required. Register at OpenTopography, then:\n  export CAS_OP"
@@ -1348,7 +1348,7 @@
     {
       "provider": "permafrost",
       "status": "healthy",
-      "response_time_ms": 1370,
+      "response_time_ms": 1024,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1356,23 +1356,23 @@
     {
       "provider": "peru_lc",
       "status": "down",
-      "response_time_ms": 647,
+      "response_time_ms": 863,
       "datasets_available": 0,
       "test_value": null,
       "error": "[peru_lc] WCS returned 403"
     },
     {
       "provider": "polaris",
-      "status": "down",
-      "response_time_ms": 15367,
-      "datasets_available": 0,
-      "test_value": null,
-      "error": "[polaris] Tile download failed: "
+      "status": "healthy",
+      "response_time_ms": 1303,
+      "datasets_available": 78,
+      "test_value": 23.462013244628906,
+      "error": null
     },
     {
       "provider": "portugal_geology",
       "status": "down",
-      "response_time_ms": 60011,
+      "response_time_ms": 60016,
       "datasets_available": 0,
       "test_value": null,
       "error": "[portugal_geology] WCS request failed: "
@@ -1380,7 +1380,7 @@
     {
       "provider": "portugal_lc",
       "status": "healthy",
-      "response_time_ms": 3599,
+      "response_time_ms": 16409,
       "datasets_available": 1,
       "test_value": 0.0005,
       "error": null
@@ -1388,7 +1388,7 @@
     {
       "provider": "ramsar_wetlands",
       "status": "healthy",
-      "response_time_ms": 815,
+      "response_time_ms": 2756,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1396,7 +1396,7 @@
     {
       "provider": "rema",
       "status": "healthy",
-      "response_time_ms": 2423,
+      "response_time_ms": 1866,
       "datasets_available": 1,
       "test_value": 59.840370178222656,
       "error": null
@@ -1404,23 +1404,23 @@
     {
       "provider": "scotland_lc",
       "status": "healthy",
-      "response_time_ms": 894,
+      "response_time_ms": 14026,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
     },
     {
       "provider": "slovenia_dem",
-      "status": "healthy",
-      "response_time_ms": 65987,
-      "datasets_available": 1,
-      "test_value": 94.74132,
-      "error": null
+      "status": "down",
+      "response_time_ms": 155918,
+      "datasets_available": 0,
+      "test_value": null,
+      "error": "[slovenia_dem] WCS returned 504"
     },
     {
       "provider": "slovenia_lc",
       "status": "healthy",
-      "response_time_ms": 702,
+      "response_time_ms": 696,
       "datasets_available": 1,
       "test_value": 0.0,
       "error": null
@@ -1428,7 +1428,7 @@
     {
       "provider": "slovenia_soil",
       "status": "healthy",
-      "response_time_ms": 10917,
+      "response_time_ms": 13279,
       "datasets_available": 1,
       "test_value": 0.0,
       "error": null
@@ -1436,7 +1436,7 @@
     {
       "provider": "soilgrids_derived",
       "status": "healthy",
-      "response_time_ms": 10264,
+      "response_time_ms": 12670,
       "datasets_available": 2,
       "test_value": 80.96666666666667,
       "error": null
@@ -1444,7 +1444,7 @@
     {
       "provider": "spain_clay_minerals",
       "status": "healthy",
-      "response_time_ms": 420,
+      "response_time_ms": 545,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1452,7 +1452,7 @@
     {
       "provider": "spain_hydro",
       "status": "healthy",
-      "response_time_ms": 1060,
+      "response_time_ms": 1250,
       "datasets_available": 1,
       "test_value": 0.0018,
       "error": null
@@ -1460,7 +1460,7 @@
     {
       "provider": "spain_hydrogeology",
       "status": "healthy",
-      "response_time_ms": 608,
+      "response_time_ms": 638,
       "datasets_available": 1,
       "test_value": 0.0003,
       "error": null
@@ -1468,7 +1468,7 @@
     {
       "provider": "spain_land_use",
       "status": "healthy",
-      "response_time_ms": 1915,
+      "response_time_ms": 2154,
       "datasets_available": 1,
       "test_value": 0.0108,
       "error": null
@@ -1476,7 +1476,7 @@
     {
       "provider": "spain_lithology",
       "status": "healthy",
-      "response_time_ms": 405,
+      "response_time_ms": 427,
       "datasets_available": 1,
       "test_value": 0.4578,
       "error": null
@@ -1484,7 +1484,7 @@
     {
       "provider": "spain_mdt",
       "status": "healthy",
-      "response_time_ms": 740,
+      "response_time_ms": 839,
       "datasets_available": 1,
       "test_value": 589.8415307199091,
       "error": null
@@ -1492,7 +1492,7 @@
     {
       "provider": "spain_quaternary",
       "status": "healthy",
-      "response_time_ms": 675,
+      "response_time_ms": 807,
       "datasets_available": 1,
       "test_value": 0.2659,
       "error": null
@@ -1500,7 +1500,7 @@
     {
       "provider": "ssurgo",
       "status": "healthy",
-      "response_time_ms": 120460,
+      "response_time_ms": 1546,
       "datasets_available": 9,
       "test_value": 32.5769230769231,
       "error": null
@@ -1508,7 +1508,7 @@
     {
       "provider": "ssurgo_hsg",
       "status": "healthy",
-      "response_time_ms": 120172,
+      "response_time_ms": 381,
       "datasets_available": 1,
       "test_value": 0.5933,
       "error": null
@@ -1516,7 +1516,7 @@
     {
       "provider": "sweden_lc",
       "status": "healthy",
-      "response_time_ms": 1273,
+      "response_time_ms": 1910,
       "datasets_available": 1,
       "test_value": 0.0169,
       "error": null
@@ -1524,7 +1524,7 @@
     {
       "provider": "sweden_soil",
       "status": "healthy",
-      "response_time_ms": 862,
+      "response_time_ms": 957,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1532,7 +1532,7 @@
     {
       "provider": "swiss_dem",
       "status": "healthy",
-      "response_time_ms": 4810,
+      "response_time_ms": 4974,
       "datasets_available": 1,
       "test_value": 1697.9813232421875,
       "error": null
@@ -1540,7 +1540,7 @@
     {
       "provider": "swiss_erosion_flow",
       "status": "healthy",
-      "response_time_ms": 758,
+      "response_time_ms": 923,
       "datasets_available": 1,
       "test_value": 0.0033,
       "error": null
@@ -1548,7 +1548,7 @@
     {
       "provider": "swiss_glacier",
       "status": "healthy",
-      "response_time_ms": 3945,
+      "response_time_ms": 381,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1556,7 +1556,7 @@
     {
       "provider": "swiss_groundwater",
       "status": "healthy",
-      "response_time_ms": 778,
+      "response_time_ms": 844,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1564,7 +1564,7 @@
     {
       "provider": "swiss_lakes",
       "status": "healthy",
-      "response_time_ms": 356,
+      "response_time_ms": 409,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1572,7 +1572,7 @@
     {
       "provider": "swiss_permafrost",
       "status": "healthy",
-      "response_time_ms": 391,
+      "response_time_ms": 3625,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1580,7 +1580,7 @@
     {
       "provider": "swiss_rivers",
       "status": "healthy",
-      "response_time_ms": 299,
+      "response_time_ms": 3629,
       "datasets_available": 1,
       "test_value": 0.0034,
       "error": null
@@ -1588,7 +1588,7 @@
     {
       "provider": "swiss_slope_30",
       "status": "healthy",
-      "response_time_ms": 529,
+      "response_time_ms": 545,
       "datasets_available": 1,
       "test_value": 0.0811,
       "error": null
@@ -1596,7 +1596,7 @@
     {
       "provider": "swiss_soil_depth",
       "status": "healthy",
-      "response_time_ms": 745,
+      "response_time_ms": 5696,
       "datasets_available": 1,
       "test_value": 0.5562,
       "error": null
@@ -1604,7 +1604,7 @@
     {
       "provider": "swiss_stream_order",
       "status": "healthy",
-      "response_time_ms": 364,
+      "response_time_ms": 5969,
       "datasets_available": 1,
       "test_value": 254.744644,
       "error": null
@@ -1612,7 +1612,7 @@
     {
       "provider": "swiss_surface_runoff",
       "status": "healthy",
-      "response_time_ms": 4740,
+      "response_time_ms": 1328,
       "datasets_available": 1,
       "test_value": 0.0042,
       "error": null
@@ -1620,7 +1620,7 @@
     {
       "provider": "swiss_water_connect",
       "status": "healthy",
-      "response_time_ms": 4585,
+      "response_time_ms": 593,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1628,7 +1628,7 @@
     {
       "provider": "tandem_x",
       "status": "auth_gated",
-      "response_time_ms": 4,
+      "response_time_ms": 3,
       "datasets_available": 0,
       "test_value": null,
       "error": "auth-gated: [tandem_x] Registration required. Register at: https://sso.eoc.dlr.de/pwm-tdmdem90\nFree registration required (DLR).\n1. Register at: https://sso.eoc.dlr.de/pwm-"
@@ -1636,7 +1636,7 @@
     {
       "provider": "terraclimate",
       "status": "healthy",
-      "response_time_ms": 3931,
+      "response_time_ms": 5303,
       "datasets_available": 11,
       "test_value": 59.750000953674316,
       "error": null
@@ -1644,7 +1644,7 @@
     {
       "provider": "uk_agri_land_class",
       "status": "healthy",
-      "response_time_ms": 1203,
+      "response_time_ms": 1536,
       "datasets_available": 1,
       "test_value": 0.3619,
       "error": null
@@ -1652,7 +1652,7 @@
     {
       "provider": "uk_bgs_geology",
       "status": "healthy",
-      "response_time_ms": 674,
+      "response_time_ms": 841,
       "datasets_available": 1,
       "test_value": 0.0003,
       "error": null
@@ -1660,7 +1660,7 @@
     {
       "provider": "uk_drinking_water",
       "status": "healthy",
-      "response_time_ms": 1125,
+      "response_time_ms": 1386,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1668,7 +1668,7 @@
     {
       "provider": "uk_flood_defences",
       "status": "healthy",
-      "response_time_ms": 1079,
+      "response_time_ms": 1238,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1676,7 +1676,7 @@
     {
       "provider": "uk_groundwater_bodies",
       "status": "healthy",
-      "response_time_ms": 1171,
+      "response_time_ms": 1383,
       "datasets_available": 1,
       "test_value": 0.0002,
       "error": null
@@ -1684,7 +1684,7 @@
     {
       "provider": "uk_historic_flood",
       "status": "healthy",
-      "response_time_ms": 1048,
+      "response_time_ms": 1316,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1692,7 +1692,7 @@
     {
       "provider": "uk_lidar",
       "status": "healthy",
-      "response_time_ms": 2010,
+      "response_time_ms": 2354,
       "datasets_available": 1,
       "test_value": 115.936996,
       "error": null
@@ -1700,7 +1700,7 @@
     {
       "provider": "uk_soilscapes",
       "status": "healthy",
-      "response_time_ms": 691,
+      "response_time_ms": 651,
       "datasets_available": 1,
       "test_value": 0.9524,
       "error": null
@@ -1708,7 +1708,7 @@
     {
       "provider": "uk_source_protection",
       "status": "healthy",
-      "response_time_ms": 1109,
+      "response_time_ms": 1295,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1716,7 +1716,7 @@
     {
       "provider": "us_ned_slope",
       "status": "healthy",
-      "response_time_ms": 7135,
+      "response_time_ms": 3044,
       "datasets_available": 1,
       "test_value": 432.4369201660156,
       "error": null
@@ -1724,7 +1724,7 @@
     {
       "provider": "usda_cdl",
       "status": "healthy",
-      "response_time_ms": 3002,
+      "response_time_ms": 2241,
       "datasets_available": 1,
       "test_value": 0.0073,
       "error": null
@@ -1732,7 +1732,7 @@
     {
       "provider": "usgs_3dep",
       "status": "healthy",
-      "response_time_ms": 1764,
+      "response_time_ms": 2741,
       "datasets_available": 1,
       "test_value": 432.6322021484375,
       "error": null
@@ -1740,7 +1740,7 @@
     {
       "provider": "usgs_gap",
       "status": "healthy",
-      "response_time_ms": 4226,
+      "response_time_ms": 2720,
       "datasets_available": 1,
       "test_value": 0.0172,
       "error": null
@@ -1748,7 +1748,7 @@
     {
       "provider": "usgs_geology",
       "status": "healthy",
-      "response_time_ms": 421,
+      "response_time_ms": 409,
       "datasets_available": 1,
       "test_value": 0.646,
       "error": null
@@ -1756,7 +1756,7 @@
     {
       "provider": "usgs_karst",
       "status": "healthy",
-      "response_time_ms": 2633,
+      "response_time_ms": 770,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
@@ -1764,7 +1764,7 @@
     {
       "provider": "usgs_lcmap",
       "status": "healthy",
-      "response_time_ms": 2047,
+      "response_time_ms": 2069,
       "datasets_available": 1,
       "test_value": 0.0036,
       "error": null
@@ -1772,7 +1772,7 @@
     {
       "provider": "usgs_nhd",
       "status": "healthy",
-      "response_time_ms": 437,
+      "response_time_ms": 946,
       "datasets_available": 1,
       "test_value": 0.0051,
       "error": null
@@ -1780,7 +1780,7 @@
     {
       "provider": "usgs_wbd",
       "status": "healthy",
-      "response_time_ms": 372,
+      "response_time_ms": 1371,
       "datasets_available": 1,
       "test_value": 1.0,
       "error": null
